@@ -1,6 +1,6 @@
 <h1 align="center">Fateme Babakhani Teymoori</h1>
 
-<p align="center"><b>Backend Engineer (Python / Django) · Tehran</b></p>
+<p align="center"><b>Backend Engineer (Python / Django)</b></p>
 
 
 <p align="center">
