@@ -7,7 +7,7 @@
   <a href="mailto:fatemebabakhanit@gmail.com"><img src="https://img.shields.io/badge/Email-0A66C2?style=for-the-badge" alt="Email"></a>
 </p>
 
-<p align="center"><a href="resume.pdf">Resume</a></p>
+//<p align="center"><a href="resume.pdf">Resume</a></p>
 
 <hr>
 
