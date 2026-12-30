@@ -3,8 +3,11 @@
 <p align="center"><b>Backend Engineer (Python / Django) · Tehran</b></p>
 
 <p align="center">
-  <a href="fatemebabakhanit@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/fateme-babakhani-b35ba3264/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:fatemebabakhanit@gmail.com"><img src="https://img.shields.io/badge/Email-0A66C2?style=for-the-badge" alt="Email"></a>
 </p>
+
+<p align="center"><a href="resume.pdf">Resume</a></p>
 
 <hr>
 
